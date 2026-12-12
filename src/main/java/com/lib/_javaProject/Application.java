@@ -13,6 +13,7 @@ public class Application {
 		SpringApplication.run(Application.class, args);
 		Greeting g = new Greeting(1,"Akash Sangle");
 		System.out.println(g.id()+" "+g.content());
+		System.out.println("hello Akash Sangle patole tal sinnar dist nashik");
 	}
 
 //	@GetMapping("/hello")
